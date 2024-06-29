@@ -5,5 +5,6 @@ Welcome to the qPrimer docs! The qPrimer package is a collection of tools for de
 - Checking 
 - Annotating
 - Visualizing
+
 qPrimer also provides a config file with specific parameters for working with common primers design.
 Please use the sidebar to find detailed documentation on specific topics.
