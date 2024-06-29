@@ -1,4 +1,4 @@
-qPrimer Version: [v1.0.5](chttps://github.com/swu1019lab/qPrimer/releases/tag/v1.0.5)
+qPrimer Version: [v1.0.5](https://github.com/swu1019lab/qPrimer/releases/tag/v1.0.5)
 
 Welcome to the qPrimer docs! The qPrimer package is a collection of tools for designing, checking, annotating, and visualizing qPCR primers. Tasks include:
 - Designing
