@@ -10,7 +10,7 @@ qPrimer Version: [v1.0.5](https://github.com/swu1019lab/qPrimer/releases/tag/v1.
   - [jinja2](https://jinja.palletsprojects.com/): A fast, expressive, extensible templating engine
 
 ## Installation
-# install the package from source
+install the package from source
 ```shell
 git clone https://github.com/swu1019lab/qPrimer.git
 cd qPrimer
