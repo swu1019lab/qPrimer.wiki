@@ -24,4 +24,4 @@ optional arguments:
   --out_name OUT_NAME   Prefix name of the output file
 ```
 
-Each module is invoked with the qPrimer <command> [options] syntax. Please use the sidebar to navigate to more detailed documentation for each module.
+Each module is invoked with the `qPrimer <command> [options]` syntax. Please use the sidebar to navigate to more detailed documentation for each module.
